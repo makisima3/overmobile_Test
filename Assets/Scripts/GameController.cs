@@ -98,5 +98,7 @@ public class GameController : MonoBehaviour
         return true;
     }
 
+    /// Хук на гибель игрока (вызывается из KnightController). Зарезервирован под
+    /// экран поражения / рестарт — пока без логики.
     public void OnPlayerDied(KnightController k, Targetable t) { }
 }

@@ -42,15 +42,20 @@ public class Fx : MonoBehaviour
     void Awake()
     {
         I = this;
-        sfxSrc = gameObject.AddComponent<AudioSource>();
-        sfxSrc.playOnAwake = false; sfxSrc.spatialBlend = 0f;
-
-        musicSrc = gameObject.AddComponent<AudioSource>();
-        musicSrc.playOnAwake = false; musicSrc.loop = true; musicSrc.spatialBlend = 0f;
+        sfxSrc = AddSource(loop: false);
+        musicSrc = AddSource(loop: true);
         musicSrc.volume = musicVolume;
+        stepSrc = AddSource(loop: true);
+    }
 
-        stepSrc = gameObject.AddComponent<AudioSource>();
-        stepSrc.playOnAwake = false; stepSrc.loop = true; stepSrc.spatialBlend = 0f;
+    /// Создаёт 2D-источник звука (без 3D-панорамы, не играет на старте) на этом объекте.
+    AudioSource AddSource(bool loop)
+    {
+        var src = gameObject.AddComponent<AudioSource>();
+        src.playOnAwake = false;
+        src.spatialBlend = 0f;
+        src.loop = loop;
+        return src;
     }
 
     void Start()

@@ -101,9 +101,7 @@ public class KnightController : MonoBehaviour
 
         if (t.kind == TargetKind.Chest)
         {
-            anim.SetTrigger("Attack");        // та же атака, что и по гоблину
-            if (Fx.I) Fx.I.Sound(Fx.I.attack);
-            yield return new WaitForSeconds(0.3f);
+            yield return Strike();            // та же атака, что и по гоблину
             t.Defeat();                       // сундук открывается и подпрыгивает
             if (Fx.I) { Fx.I.Charge(transform.position); Fx.I.Sound(Fx.I.chestOpen); } // электро-заряд на рыцаре
             gc.OnLevelGained(this, t, 3);     // бейдж «3» летит к игроку, число растёт
@@ -114,9 +112,7 @@ public class KnightController : MonoBehaviour
         {
             if (level >= t.level)
             {
-                anim.SetTrigger("Attack");
-                if (Fx.I) Fx.I.Sound(Fx.I.attack);
-                yield return new WaitForSeconds(0.3f); // игрок сильнее — добиваем рано
+                yield return Strike();        // игрок сильнее — добиваем рано
                 t.Defeat();
                 if (Fx.I) { Fx.I.HitExplosion(t.transform.position); Fx.I.Sound(Fx.I.mobDeath); } // взрыв по мобу
                 gc.OnLevelGained(this, t, t.level);
@@ -134,6 +130,14 @@ public class KnightController : MonoBehaviour
                 gc.OnPlayerDied(this, t);
             }
         }
+    }
+
+    /// Один удар рыцаря: триггер атаки + звук взмаха и пауза до момента «попадания».
+    IEnumerator Strike()
+    {
+        anim.SetTrigger("Attack");
+        if (Fx.I) Fx.I.Sound(Fx.I.attack);
+        yield return new WaitForSeconds(0.3f);
     }
 
     /// Меч выпрыгивает из открытого сундука (спрайт sword_blur), летит по дуге к руке
