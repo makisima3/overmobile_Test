@@ -99,615 +99,6 @@ ScriptedImporter:
     spritePosition: {x: 0, y: 0}
   mosaicSpriteImportData: []
   rigSpriteImportData:
-  - name: Sizes_grid
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 4
-      y: 2212
-      width: 1624
-      height: 1624
-    spriteID: 5a7b1ca61f27eb54c8980cac899bbdc8
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 4, y: 2212}
-    spritePosition: {x: 282, y: 333}
-  - name: Click
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1636
-      y: 3193
-      width: 130
-      height: 130
-    spriteID: 317171d82a1976044ad0ffa936f1d56a
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1636, y: 3193}
-    spritePosition: {x: 1231, y: 934}
-  - name: Her
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1636
-      y: 3443
-      width: 98
-      height: 137
-    spriteID: 5ff72004b9a398a4ab9d934e6b9539d8
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1636, y: 3443}
-    spritePosition: {x: 735, y: 1290}
-  - name: Shadow_hero
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1700
-      y: 3822
-      width: 65
-      height: 30
-    spriteID: c7e31d91678f5aa469a1f0b94a00da99
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1700, y: 3822}
-    spritePosition: {x: 747, y: 1287}
-  - name: 37
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1742
-      y: 3443
-      width: 43
-      height: 28
-    spriteID: d8a6ca5f4209ffb4eab272753d25bcfe
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1742, y: 3443}
-    spritePosition: {x: 739, y: 1047}
-  - name: 13
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1742
-      y: 3509
-      width: 40
-      height: 28
-    spriteID: 5a23006a9764ad84cb3d2f465c0982d9
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1742, y: 3509}
-    spritePosition: {x: 1021, y: 1026}
-  - name: 4
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1866
-      y: 3141
-      width: 21
-      height: 28
-    spriteID: e7078e81eeed4fa449ceef6908a35b61
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1866, y: 3141}
-    spritePosition: {x: 845, y: 1234}
-  - name: red_ellipse_02
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1970
-      y: 2798
-      width: 111
-      height: 71
-    spriteID: 85857c5ded4fcd944a58822a2439dd46
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1970, y: 2798}
-    spritePosition: {x: 800, y: 1210}
-  - name: 3
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1636
-      y: 3928
-      width: 20
-      height: 28
-    spriteID: fa2a475ad6b47fd468bd0d993014ab43
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1636, y: 3928}
-    spritePosition: {x: 1251, y: 1275}
-  - name: red_ellipse_01
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1700
-      y: 3754
-      width: 86
-      height: 60
-    spriteID: 60eb1b581dd45d94191d7c056f93011f
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1700, y: 3754}
-    spritePosition: {x: 1218, y: 1255}
-  - name: 21
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1742
-      y: 3545
-      width: 38
-      height: 28
-    spriteID: a1f25be4ef409a540b34fb6a5e387ac4
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1742, y: 3545}
-    spritePosition: {x: 1479, y: 1141}
-  - name: 3
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1636
-      y: 3964
-      width: 20
-      height: 28
-    spriteID: ed27495ac71886d48bf01d34715d3dad
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1636, y: 3964}
-    spritePosition: {x: 1095, y: 1322}
-  - name: green_ellipse_01
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1700
-      y: 3682
-      width: 92
-      height: 64
-    spriteID: 93d141a7a1485de4f88d911b779d090f
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1700, y: 3682}
-    spritePosition: {x: 1062, y: 1302}
-  - name: Player
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1636
-      y: 3331
-      width: 158
-      height: 104
-    spriteID: 7b9e2ed2dc23b5f498bc4805578f84a2
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1636, y: 3331}
-    spritePosition: {x: 703, y: 1251}
-  - name: 2
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1636
-      y: 4000
-      width: 20
-      height: 28
-    spriteID: 5ac8d3545e16c5b4490238dfc5371e30
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1636, y: 4000}
-    spritePosition: {x: 774, y: 1434}
-  - name: red_ellipse_03
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1795
-      y: 3063
-      width: 106
-      height: 70
-    spriteID: d2731f2fbf8bd524aa697bcc2bf83948
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1795, y: 3063}
-    spritePosition: {x: 731, y: 1412}
-  - name: Sprut
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1636
-      y: 2883
-      width: 266
-      height: 172
-    spriteID: d4ae2405cfa04ba408d67c0e29f90f23
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1636, y: 2883}
-    spritePosition: {x: 1391, y: 978}
-  - name: Skat
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1636
-      y: 2630
-      width: 326
-      height: 245
-    spriteID: 90c3c1f20ef2a4343a36f7e830d858ff
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1636, y: 2630}
-    spritePosition: {x: 843, y: 855}
-  - name: Enemy_01
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1636
-      y: 3682
-      width: 56
-      height: 115
-    spriteID: ee64844969ffa944eb6656139a9ab44e
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1636, y: 3682}
-    spritePosition: {x: 1238, y: 1150}
-  - name: Enemy_cicle
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 2089
-      y: 2798
-      width: 107
-      height: 71
-    spriteID: 8bca42f3dcbe18c41a79be285b656e79
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 2089, y: 2798}
-    spritePosition: {x: 1209, y: 1123}
-  - name: Sh 5
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1742
-      y: 3479
-      width: 51
-      height: 22
-    spriteID: 369c1c783f6a4294ab3c85c91c35add2
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1742, y: 3479}
-    spritePosition: {x: 1238, y: 1144}
-  - name: Enemy_01
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1636
-      y: 3805
-      width: 56
-      height: 115
-    spriteID: c382eb01bd0ad6046a5dbc282431772f
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1636, y: 3805}
-    spritePosition: {x: 832, y: 1114}
-  - name: Enemy_cicle
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1636
-      y: 3588
-      width: 132
-      height: 86
-    spriteID: 784855179c1d2bf4caf0740d0ee57422
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1636, y: 3588}
-    spritePosition: {x: 790, y: 1080}
-  - name: Sh 4
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1795
-      y: 3141
-      width: 63
-      height: 33
-    spriteID: a37da8440880fc0479ed9bd51b85d5bc
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1795, y: 3141}
-    spritePosition: {x: 826, y: 1106}
-  - name: shark
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1970
-      y: 2630
-      width: 219
-      height: 160
-    spriteID: e2d7c4d4761ca5648a03a4e08d9e8b4b
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1970, y: 2630}
-    spritePosition: {x: 653, y: 937}
-  - name: chest_close
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1774
-      y: 3193
-      width: 119
-      height: 113
-    spriteID: a305c8b39cc46d0449fce2fc8685ee36
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1774, y: 3193}
-    spritePosition: {x: 1042, y: 1202}
-  - name: ship
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 2212
-      y: 4
-      width: 613
-      height: 510
-    spriteID: d3ac8963c0d64d845809eff6c39d1a3a
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 2212, y: 4}
-    spritePosition: {x: 596, y: 461}
-  - name: boat
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1636
-      y: 3063
-      width: 151
-      height: 122
-    spriteID: 780c017b60633824f8b29ee26cb8dcdb
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1636, y: 3063}
-    spritePosition: {x: 1531, y: 748}
-  - name: House
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    rect:
-      serializedVersion: 2
-      x: 1636
-      y: 2212
-      width: 524
-      height: 410
-    spriteID: 672dc19b5e070f44cb5d4df60acdd8c8
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 1636, y: 2212}
-    spritePosition: {x: 935, y: 1295}
   - name: BG
     originalName: 
     pivot: {x: 0.5, y: 0.5}
@@ -821,7 +212,7 @@ ScriptedImporter:
     layerID: 82
     mosaicPosition: {x: 4, y: 2212}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: Click
     spriteName: Click
@@ -831,7 +222,7 @@ ScriptedImporter:
     layerID: 69
     mosaicPosition: {x: 1636, y: 3193}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: Her
     spriteName: Her
@@ -841,7 +232,7 @@ ScriptedImporter:
     layerID: 104
     mosaicPosition: {x: 1636, y: 3443}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: Shadow_hero
     spriteName: Shadow_hero
@@ -851,7 +242,7 @@ ScriptedImporter:
     layerID: 63
     mosaicPosition: {x: 1700, y: 3822}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: Ellipse 1 copy 6
     spriteName: 
@@ -951,7 +342,7 @@ ScriptedImporter:
     layerID: 24
     mosaicPosition: {x: 1742, y: 3443}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: 13
     spriteName: 13
@@ -961,7 +352,7 @@ ScriptedImporter:
     layerID: 58
     mosaicPosition: {x: 1742, y: 3509}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: 4
     spriteName: 4
@@ -971,7 +362,7 @@ ScriptedImporter:
     layerID: 44
     mosaicPosition: {x: 1866, y: 3141}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: red_ellipse_02
     spriteName: red_ellipse_02
@@ -981,7 +372,7 @@ ScriptedImporter:
     layerID: 43
     mosaicPosition: {x: 1970, y: 2798}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: 3
     spriteName: 3
@@ -991,7 +382,7 @@ ScriptedImporter:
     layerID: 42
     mosaicPosition: {x: 1636, y: 3928}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: red_ellipse_01
     spriteName: red_ellipse_01
@@ -1001,7 +392,7 @@ ScriptedImporter:
     layerID: 41
     mosaicPosition: {x: 1700, y: 3754}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: 21
     spriteName: 21
@@ -1011,7 +402,7 @@ ScriptedImporter:
     layerID: 60
     mosaicPosition: {x: 1742, y: 3545}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: 3
     spriteName: 3
@@ -1021,7 +412,7 @@ ScriptedImporter:
     layerID: 62
     mosaicPosition: {x: 1636, y: 3964}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: green_ellipse_01
     spriteName: green_ellipse_01
@@ -1031,7 +422,7 @@ ScriptedImporter:
     layerID: 61
     mosaicPosition: {x: 1700, y: 3682}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: Player
     spriteName: Player
@@ -1041,7 +432,7 @@ ScriptedImporter:
     layerID: 64
     mosaicPosition: {x: 1636, y: 3331}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: 2
     spriteName: 2
@@ -1051,7 +442,7 @@ ScriptedImporter:
     layerID: 67
     mosaicPosition: {x: 1636, y: 4000}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: red_ellipse_03
     spriteName: red_ellipse_03
@@ -1061,7 +452,7 @@ ScriptedImporter:
     layerID: 66
     mosaicPosition: {x: 1795, y: 3063}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: Sprut
     spriteName: Sprut
@@ -1071,7 +462,7 @@ ScriptedImporter:
     layerID: 59
     mosaicPosition: {x: 1636, y: 2883}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: rod
     spriteName: 
@@ -1101,7 +492,7 @@ ScriptedImporter:
     layerID: 55
     mosaicPosition: {x: 1636, y: 2630}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: Enemy_01
     spriteName: Enemy_01
@@ -1111,7 +502,7 @@ ScriptedImporter:
     layerID: 95
     mosaicPosition: {x: 1636, y: 3682}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: Enemy_cicle
     spriteName: Enemy_cicle
@@ -1121,7 +512,7 @@ ScriptedImporter:
     layerID: 39
     mosaicPosition: {x: 2089, y: 2798}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: Sh 5
     spriteName: Sh 5
@@ -1131,7 +522,7 @@ ScriptedImporter:
     layerID: 38
     mosaicPosition: {x: 1742, y: 3479}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: Enemy_01
     spriteName: Enemy_01
@@ -1141,7 +532,7 @@ ScriptedImporter:
     layerID: 92
     mosaicPosition: {x: 1636, y: 3805}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: Enemy_cicle
     spriteName: Enemy_cicle
@@ -1151,7 +542,7 @@ ScriptedImporter:
     layerID: 26
     mosaicPosition: {x: 1636, y: 3588}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: Sh 4
     spriteName: Sh 4
@@ -1161,7 +552,7 @@ ScriptedImporter:
     layerID: 25
     mosaicPosition: {x: 1795, y: 3141}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: shark
     spriteName: shark
@@ -1171,7 +562,7 @@ ScriptedImporter:
     layerID: 23
     mosaicPosition: {x: 1970, y: 2630}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: chest_open
     spriteName: 
@@ -1191,7 +582,7 @@ ScriptedImporter:
     layerID: 10
     mosaicPosition: {x: 1774, y: 3193}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: ' Buildings'
     spriteName: 
@@ -1211,7 +602,7 @@ ScriptedImporter:
     layerID: 90
     mosaicPosition: {x: 2212, y: 4}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: boat
     spriteName: boat
@@ -1221,7 +612,7 @@ ScriptedImporter:
     layerID: 7
     mosaicPosition: {x: 1636, y: 3063}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: House
     spriteName: House
@@ -1231,7 +622,7 @@ ScriptedImporter:
     layerID: 9
     mosaicPosition: {x: 1636, y: 2212}
     flatten: 0
-    isImported: 1
+    isImported: 0
     isVisible: 1
   - name: BG
     spriteName: BG
@@ -1244,7 +635,193 @@ ScriptedImporter:
     isImported: 1
     isVisible: 1
   sharedRigPSDLayers: []
-  pSDLayerImportSetting: []
+  pSDLayerImportSetting:
+  - spriteId: 5a7b1ca61f27eb54c8980cac899bbdc8
+    name: Sizes_grid
+    layerId: 82
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: 317171d82a1976044ad0ffa936f1d56a
+    name: Click
+    layerId: 69
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: 5ff72004b9a398a4ab9d934e6b9539d8
+    name: Her
+    layerId: 104
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: c7e31d91678f5aa469a1f0b94a00da99
+    name: Shadow_hero
+    layerId: 63
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: d8a6ca5f4209ffb4eab272753d25bcfe
+    name: 37
+    layerId: 24
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: 5a23006a9764ad84cb3d2f465c0982d9
+    name: 13
+    layerId: 58
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: e7078e81eeed4fa449ceef6908a35b61
+    name: 4
+    layerId: 44
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: 85857c5ded4fcd944a58822a2439dd46
+    name: red_ellipse_02
+    layerId: 43
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: fa2a475ad6b47fd468bd0d993014ab43
+    name: 3
+    layerId: 42
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: 60eb1b581dd45d94191d7c056f93011f
+    name: red_ellipse_01
+    layerId: 41
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: a1f25be4ef409a540b34fb6a5e387ac4
+    name: 21
+    layerId: 60
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: ed27495ac71886d48bf01d34715d3dad
+    name: 3
+    layerId: 62
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: 93d141a7a1485de4f88d911b779d090f
+    name: green_ellipse_01
+    layerId: 61
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: 7b9e2ed2dc23b5f498bc4805578f84a2
+    name: Player
+    layerId: 64
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: 5ac8d3545e16c5b4490238dfc5371e30
+    name: 2
+    layerId: 67
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: d2731f2fbf8bd524aa697bcc2bf83948
+    name: red_ellipse_03
+    layerId: 66
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: d4ae2405cfa04ba408d67c0e29f90f23
+    name: Sprut
+    layerId: 59
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: 90c3c1f20ef2a4343a36f7e830d858ff
+    name: Skat
+    layerId: 55
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: ee64844969ffa944eb6656139a9ab44e
+    name: Enemy_01
+    layerId: 95
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: 8bca42f3dcbe18c41a79be285b656e79
+    name: Enemy_cicle
+    layerId: 39
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: 369c1c783f6a4294ab3c85c91c35add2
+    name: Sh 5
+    layerId: 38
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: c382eb01bd0ad6046a5dbc282431772f
+    name: Enemy_01
+    layerId: 92
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: 784855179c1d2bf4caf0740d0ee57422
+    name: Enemy_cicle
+    layerId: 26
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: a37da8440880fc0479ed9bd51b85d5bc
+    name: Sh 4
+    layerId: 25
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: e2d7c4d4761ca5648a03a4e08d9e8b4b
+    name: shark
+    layerId: 23
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: a305c8b39cc46d0449fce2fc8685ee36
+    name: chest_close
+    layerId: 10
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: 05112d5f2685d8949ae9cf3fbab0889b
+    name: ' Buildings'
+    layerId: 72
+    flatten: 0
+    isGroup: 1
+    importLayer: 0
+  - spriteId: d3ac8963c0d64d845809eff6c39d1a3a
+    name: ship
+    layerId: 90
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: 780c017b60633824f8b29ee26cb8dcdb
+    name: boat
+    layerId: 7
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: 672dc19b5e070f44cb5d4df60acdd8c8
+    name: House
+    layerId: 9
+    flatten: 0
+    isGroup: 0
+    importLayer: 0
+  - spriteId: 61fb5f8fd3f0f554cae6bd5d0c266169
+    name: BG
+    layerId: 4
+    flatten: 0
+    isGroup: 0
+    importLayer: 1
   importFileNodeState: 1
   platformSettingsDirtyTick: 639179831256117956
   spriteSizeExpandChanged: 0
